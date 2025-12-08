@@ -1,8 +1,11 @@
 import os.path
 import cv2
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+CONFIG_PATH = os.path.join(BASE_DIR, "..", "configuration")
+
 def get_params():
-    with open("../configuration", "r") as f:
+    with open(CONFIG_PATH, "r") as f:
         #resolution = None
         paths = []
         for line in f:
